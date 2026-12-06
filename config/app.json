@@ -1,6 +1,11 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "All tools Zenfix",
+  "packageName": "com.web2apk.alltoolszenfixkeah",
+  "orientation": "portrait",
+  "permissions": [
+    "video",
+    "audio",
+    "file_manager",
+    "wake_lock"
+  ]
 }
